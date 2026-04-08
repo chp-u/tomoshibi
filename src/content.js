@@ -1,3 +1,4 @@
+
 // 飲食店「燈火（TOMOSHIBI）」のコンテンツデータ
 
 export const siteConfig = {
